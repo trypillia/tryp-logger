@@ -8,6 +8,7 @@
 
 [![Run Tests](https://github.com/trypillia/tryp-logger/actions/workflows/test.yml/badge.svg)](https://github.com/trypillia/tryp-logger/actions/workflows/test.yml)
 [![Test Coverage](https://img.shields.io/codecov/c/github/trypillia/tryp-logger?label=Test%20Coverage&logo=codecov)](https://app.codecov.io/gh/trypillia/tryp-logger)
+[![License: CSSM Unlimited License v2.0](https://img.shields.io/badge/License-CSSM%20Unlimited%20License%20v2.0-blue.svg?logo=opensourceinitiative)](LICENSE)
 
 [Features](#features) · [Installation](#installation) · [Usage](#usage) · [Contributing](#contributing)
 
