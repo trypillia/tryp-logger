@@ -15,6 +15,8 @@
 
 </div>
 
+**tryp-logger** provides structured, module-scoped logging for Trypillia applications. It supports log level filtering, direct file output, and built-in JSON serialization for seamless integration with centralized log management systems.
+
 ## Features
 
 - **Object-Oriented API**: Create logger instances per module.
