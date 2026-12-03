@@ -1,9 +1,19 @@
+<div align="center">
+
+<img src="public/logo-squircle.svg" alt="tryp-logger" width="160" height="160" />
+
 # tryp-logger
+
+*A professional logging library for the Trypillia programming language.*
 
 [![Run Tests](https://github.com/trypillia/tryp-logger/actions/workflows/test.yml/badge.svg)](https://github.com/trypillia/tryp-logger/actions/workflows/test.yml)
 [![Test Coverage](https://img.shields.io/codecov/c/github/trypillia/tryp-logger?label=Test%20Coverage&logo=codecov)](https://app.codecov.io/gh/trypillia/tryp-logger)
 
-A professional logging library for the Trypillia programming language.
+[Features](#features) · [Installation](#installation) · [Usage](#usage) · [Contributing](#contributing)
+
+---
+
+</div>
 
 ## Features
 
