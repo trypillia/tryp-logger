@@ -1,4 +1,4 @@
-load "main.try";
+import "main.try";
 use TrypLogger.Logger;
 use TrypLogger.LogLevel;
 
