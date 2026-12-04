@@ -36,7 +36,9 @@ tryppm install github:trypillia/tryp-logger
 ## Usage
 
 ```javascript
-load "tryp_modules/autoload.try";
+import "tryp_modules/autoload.try";
+use TrypLogger.Logger;
+use TrypLogger.LogLevel;
 
 // Initialize loggers
 let authLog = Logger("Auth");
