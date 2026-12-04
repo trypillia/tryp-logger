@@ -2,4 +2,4 @@
 // Version: 1.0.0
 // Entry point
 
-load "src/Logger.try";
+import "src/Logger.try";
